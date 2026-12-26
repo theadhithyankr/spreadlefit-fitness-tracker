@@ -1,66 +1,13 @@
-<div align="center">
-
 # SpreadleFit Fitness Tracker
 
-Fitness tracking app for logging activity and routines.
+Android fitness tracker for logging strength, cardio, and isometric workouts, tracking equipment, and viewing progress graphs.
 
-![Gradle](https://img.shields.io/badge/Gradle-02303A?logo=gradle) ![Java](https://img.shields.io/badge/Java-007396)
+Log strength, cardio, and isometric sessions, track workout equipment, and use graphs to review progress. See [Contributing.md](Contributing.md) and the [privacy policy](Privacy%20Policy.md).
 
-[Repository](https://github.com/theadhithyankr/spreadlefit-fitness-tracker)
+## Run locally
 
-</div>
+Open the repository in Android Studio and sync Gradle. Build a debug APK with `./gradlew assembleDebug` on macOS or Linux, or `.\gradlew.bat assembleDebug` in PowerShell.
 
-## Overview
+## License
 
-SpreadleFit Fitness Tracker is a fitness tracking project in the TheAdhithyanKR/spreadlefit-fitness-tracker repository. Fitness tracker for strength, cardio, isometric workouts, progress graphs, and workout machine tracking.
-
-The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The commands below are based on the build files present in the repository.
-
-## Key Features
-
-- Mobile-first workout or activity tracking flow
-- Screens organized around repeatable fitness logging
-- Project setup suitable for emulator testing
-- Portfolio example of a personal wellness app
-
-## Tech Stack
-
-- Gradle
-- Java
-
-## Project Structure
-
-```text
-.
-|-- .editorconfig
-|-- .project
-|-- app/.classpath
-|-- app/.project
-|-- app/lint-baseline.xml
-|-- Contributing.md
-|-- gradle.properties
-|-- gradlew
-|-- gradlew.bat
-|-- icons/baseline-help_outline-24px.svg
-|-- icons/bench.psd
-|-- LICENSE
-|-- Privacy Policy.md
-|-- README.md
-```
-
-## Setup
-
-```bash
-.\gradlew assembleDebug
-```
-
-## What This Project Demonstrates
-
-- Ability to turn a focused product idea into a working codebase
-- Practical use of the repository's chosen framework and tooling
-- Attention to deployable structure, repeatable setup, and portfolio-ready presentation
-- Project-specific implementation around fitness tracking
-
-## Links
-
-- Repository: [https://github.com/theadhithyankr/spreadlefit-fitness-tracker](https://github.com/theadhithyankr/spreadlefit-fitness-tracker)
+See [LICENSE](LICENSE).
